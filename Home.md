@@ -11,7 +11,7 @@ Welcome to the Jakes-repositry wiki!
 A paragraph of your interests in computing and why you enrolled in your course
 
 ## CO452 Lesson : {Fri 13:00 Derek}
-1. [App21-01-Enrollments](https://github.com/JakeSTW/Jakes-repository-/wiki/App21-01)   
+1. [App21-01-Enrollments](https://github.com/BNU-CO452/bluej-apps21-JakeSTW/wiki/App21-01)   
 2. [App21-02-Grades](https://github.com/BNU-CO452/bluej-apps21-JakeSTW/wiki/App21-02)   
 3. [App21-03-Products]()
 4. [App21-04-Stock]()
